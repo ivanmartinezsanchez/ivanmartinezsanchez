@@ -1,6 +1,6 @@
 <div align="center">
 
-![Iván Martínez Sánchez · Código, datos y aprendizaje](assets/banner.svg)
+![Iván Martínez Sánchez · Código, datos y aprendizaje](assets/banner-matrix.gif)
 
 ### Formación en Inteligencia Artificial · Python · Bases de datos
 
