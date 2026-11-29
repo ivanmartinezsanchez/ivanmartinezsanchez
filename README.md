@@ -6,7 +6,21 @@
 
 Aprendo construyendo proyectos, entendiendo cada decisión y mejorando paso a paso.
 
-![Python, FastAPI, PostgreSQL, Node.js, React, Linux/Bash, Docker, GitHub Actions, Seguridad y Despliegue](assets/technologies.svg)
+<p align="center">
+<a href="https://www.python.org/"><img src="https://img.shields.io/badge/Python-111827?style=for-the-badge&amp;logo=python&amp;logoColor=4ade80" alt="Python" height="28"></a>
+<a href="https://fastapi.tiangolo.com/"><img src="https://img.shields.io/badge/FastAPI-111827?style=for-the-badge&amp;logo=fastapi&amp;logoColor=4ade80" alt="FastAPI" height="28"></a>
+<a href="https://www.postgresql.org/"><img src="https://img.shields.io/badge/PostgreSQL-111827?style=for-the-badge&amp;logo=postgresql&amp;logoColor=4ade80" alt="PostgreSQL" height="28"></a>
+<a href="https://nodejs.org/"><img src="https://img.shields.io/badge/Node.js-111827?style=for-the-badge&amp;logo=nodedotjs&amp;logoColor=4ade80" alt="Node.js" height="28"></a>
+<a href="https://react.dev/"><img src="https://img.shields.io/badge/React-111827?style=for-the-badge&amp;logo=react&amp;logoColor=4ade80" alt="React" height="28"></a>
+</p>
+
+<p align="center">
+<a href="https://github.com/ivanmartinezsanchez/unix-mision"><img src="https://img.shields.io/badge/Linux-111827?style=for-the-badge&amp;logo=linux&amp;logoColor=4ade80" alt="Linux" height="28"></a>
+<a href="https://www.docker.com/"><img src="https://img.shields.io/badge/Docker-111827?style=for-the-badge&amp;logo=docker&amp;logoColor=4ade80" alt="Docker" height="28"></a>
+<a href="https://github.com/ivanmartinezsanchez/Zapateria_Phrenetic/actions"><img src="https://img.shields.io/badge/GitHub_Actions-111827?style=for-the-badge&amp;logo=githubactions&amp;logoColor=4ade80" alt="GitHub Actions" height="28"></a>
+<a href="https://owasp.org/"><img src="https://img.shields.io/badge/Seguridad-111827?style=for-the-badge&amp;logo=owasp&amp;logoColor=4ade80" alt="Seguridad" height="28"></a>
+<a href="https://github.com/ivanmartinezsanchez/Zapateria_Phrenetic"><img src="https://img.shields.io/badge/Despliegue-111827?style=for-the-badge&amp;logo=rocket&amp;logoColor=4ade80" alt="Despliegue" height="28"></a>
+</p>
 
 </div>
 
