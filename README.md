@@ -2,7 +2,7 @@
 
 ![Iván Martínez Sánchez · Código, datos y aprendizaje](assets/banner-matrix.gif)
 
-### Formación en Inteligencia Artificial · Python · Bases de datos
+### Inteligencia Artificial · Desarrollo · Sistemas y ciberseguridad
 
 Aprendo construyendo proyectos, entendiendo cada decisión y mejorando paso a paso.
 
@@ -10,6 +10,14 @@ Aprendo construyendo proyectos, entendiendo cada decisión y mejorando paso a pa
 [![FastAPI](https://img.shields.io/badge/FastAPI-API-111827?style=for-the-badge&logo=fastapi&logoColor=4ade80)](https://fastapi.tiangolo.com/)
 [![PostgreSQL](https://img.shields.io/badge/PostgreSQL-Datos-111827?style=for-the-badge&logo=postgresql&logoColor=4ade80)](https://www.postgresql.org/)
 [![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-Pruebas-111827?style=for-the-badge&logo=githubactions&logoColor=4ade80)](https://github.com/ivanmartinezsanchez/Zapateria_Phrenetic/actions)
+
+<br>
+
+[![Node.js](https://img.shields.io/badge/Node.js-npm-111827?style=for-the-badge&logo=nodedotjs&logoColor=4ade80)](https://nodejs.org/)
+[![Linux y Bash](https://img.shields.io/badge/Linux-Bash-111827?style=for-the-badge&logo=gnubash&logoColor=4ade80)](https://github.com/ivanmartinezsanchez/unix-mision)
+[![Docker](https://img.shields.io/badge/Docker-Contenedores-111827?style=for-the-badge&logo=docker&logoColor=4ade80)](https://www.docker.com/)
+[![Seguridad](https://img.shields.io/badge/Seguridad-JWT_y_permisos-111827?style=for-the-badge&logo=owasp&logoColor=4ade80)](https://github.com/ivanmartinezsanchez/Zapateria_Phrenetic)
+
 
 </div>
 
@@ -25,12 +33,14 @@ También dedico parte de mi formación a la **docencia y la preparación de mate
 
 | Área | Herramientas y práctica |
 | :--- | :--- |
-| Programación | Python y organización del código en módulos |
+| Programación | Python, JavaScript y TypeScript |
+| Desarrollo web | Node.js/npm, Vue y Vite en proyectos de aprendizaje |
 | API | FastAPI, validación con Pydantic y documentación Swagger |
 | Datos | PostgreSQL, SQL, modelado de relaciones y transacciones |
-| Persistencia | SQLAlchemy y Psycopg |
+| Persistencia y caché | SQLAlchemy, Psycopg y Redis |
+| Sistemas | Terminal Linux/Unix, Bash, PowerShell y contenedores Docker |
 | Calidad | pytest, pruebas de API y pruebas contra PostgreSQL |
-| Seguridad de aplicaciones | Autenticación JWT, contraseñas con Argon2 y control de acceso en desarrollo |
+| Ciberseguridad aplicada | Autenticación JWT, contraseñas con Argon2, permisos por rol y protección de datos |
 | Organización | Git, ramas, pull requests, historias de usuario y tableros Kanban |
 | Automatización | GitHub Actions para ejecutar las pruebas |
 
