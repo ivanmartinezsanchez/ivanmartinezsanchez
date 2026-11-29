@@ -2,47 +2,60 @@
 
 ![Iván Martínez Sánchez · Código, datos y aprendizaje](assets/banner-matrix.gif)
 
-### Inteligencia Artificial · Desarrollo · Sistemas y ciberseguridad
+### Desarrollo Full Stack · Sistemas y redes · Ciberseguridad
 
-Aprendo construyendo proyectos, entendiendo cada decisión y mejorando paso a paso.
+**Docente de FPE · Formación en Inteligencia Artificial en curso**
 
-[![Python](https://img.shields.io/badge/Python-3.12-111827?style=for-the-badge&logo=python&logoColor=4ade80)](https://www.python.org/)
-[![FastAPI](https://img.shields.io/badge/FastAPI-API-111827?style=for-the-badge&logo=fastapi&logoColor=4ade80)](https://fastapi.tiangolo.com/)
+Conecto desarrollo, infraestructura y seguridad. Aprendo construyendo y compartiendo conocimiento.
+
+[![Python](https://img.shields.io/badge/Python-Desarrollo-111827?style=for-the-badge&logo=python&logoColor=4ade80)](https://www.python.org/)
+[![Node.js](https://img.shields.io/badge/Node.js-JavaScript-111827?style=for-the-badge&logo=nodedotjs&logoColor=4ade80)](https://nodejs.org/)
+[![React](https://img.shields.io/badge/React-Web-111827?style=for-the-badge&logo=react&logoColor=4ade80)](https://react.dev/)
 [![PostgreSQL](https://img.shields.io/badge/PostgreSQL-Datos-111827?style=for-the-badge&logo=postgresql&logoColor=4ade80)](https://www.postgresql.org/)
-[![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-Pruebas-111827?style=for-the-badge&logo=githubactions&logoColor=4ade80)](https://github.com/ivanmartinezsanchez/Zapateria_Phrenetic/actions)
+[![FastAPI](https://img.shields.io/badge/FastAPI-API-111827?style=for-the-badge&logo=fastapi&logoColor=4ade80)](https://fastapi.tiangolo.com/)
 
 <br>
 
-[![Node.js](https://img.shields.io/badge/Node.js-npm-111827?style=for-the-badge&logo=nodedotjs&logoColor=4ade80)](https://nodejs.org/)
-[![Linux y Bash](https://img.shields.io/badge/Linux-Bash-111827?style=for-the-badge&logo=gnubash&logoColor=4ade80)](https://github.com/ivanmartinezsanchez/unix-mision)
+[![Linux](https://img.shields.io/badge/Linux-Bash-111827?style=for-the-badge&logo=gnubash&logoColor=4ade80)](https://github.com/ivanmartinezsanchez/unix-mision)
 [![Docker](https://img.shields.io/badge/Docker-Contenedores-111827?style=for-the-badge&logo=docker&logoColor=4ade80)](https://www.docker.com/)
-[![Seguridad](https://img.shields.io/badge/Seguridad-JWT_y_permisos-111827?style=for-the-badge&logo=owasp&logoColor=4ade80)](https://github.com/ivanmartinezsanchez/Zapateria_Phrenetic)
-
+[![Cisco](https://img.shields.io/badge/Cisco-Redes-111827?style=for-the-badge&logo=cisco&logoColor=4ade80)](https://www.netacad.com/)
+[![Splunk](https://img.shields.io/badge/Splunk-Seguridad-111827?style=for-the-badge&logo=splunk&logoColor=4ade80)](https://www.splunk.com/)
+[![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-Pruebas-111827?style=for-the-badge&logo=githubactions&logoColor=4ade80)](https://github.com/ivanmartinezsanchez/Zapateria_Phrenetic/actions)
 
 </div>
 
 ## 🟢 Sobre mí
 
-Soy **Iván Martínez Sánchez**. Estoy formándome en Inteligencia Artificial y desarrollo de aplicaciones, con especial interés en **Python, bases de datos, sistemas y ciberseguridad**.
+Soy **Iván Martínez Sánchez**, Técnico Superior en Desarrollo de Aplicaciones Web, con formación en **ciberseguridad, sistemas y redes**, experiencia en **soporte IT L1** y prácticas de **desarrollo Full Stack**. Actualmente también ejerzo como **docente de Formación Profesional para el Empleo**.
 
-Mi aprendizaje se apoya en proyectos prácticos: diseñar una base de datos, construir una API, comprobar sus reglas con pruebas y organizar el trabajo con GitHub. Me interesa comprender cómo funciona cada pieza y poder explicarla con claridad.
+He trabajado con Node.js, React, Next.js y WordPress en mis prácticas de desarrollo, y con diagnóstico de incidencias, conectividad, cuentas y permisos en soporte. Mi formación incluye redes Cisco, análisis de seguridad y herramientas de Blue Team y seguridad web.
 
-También dedico parte de mi formación a la **docencia y la preparación de materiales educativos**. Este perfil reúne mi trabajo y mi evolución; los proyectos formativos se van ampliando conforme aprendo.
+Sigo ampliando mi perfil con el **Bootcamp de Inteligencia Artificial de Factoría F5** y la **Licenciatura en Análisis de Sistemas Informáticos**, ambos en curso. Aquí comparto proyectos, prácticas y materiales con los que consolido y explico lo aprendido.
 
-## 🧩 Tecnologías con las que estoy trabajando
+## 🧩 Tecnologías y áreas de trabajo
+
+Selección de herramientas utilizadas en proyectos, prácticas profesionales o formación; no todas representan el mismo nivel de experiencia.
 
 | Área | Herramientas y práctica |
 | :--- | :--- |
-| Programación | Python, JavaScript y TypeScript |
-| Desarrollo web | Node.js/npm, Vue y Vite en proyectos de aprendizaje |
-| API | FastAPI, validación con Pydantic y documentación Swagger |
-| Datos | PostgreSQL, SQL, modelado de relaciones y transacciones |
-| Persistencia y caché | SQLAlchemy, Psycopg y Redis |
-| Sistemas | Terminal Linux/Unix, Bash, PowerShell y contenedores Docker |
-| Calidad | pytest, pruebas de API y pruebas contra PostgreSQL |
-| Ciberseguridad aplicada | Autenticación JWT, contraseñas con Argon2, permisos por rol y protección de datos |
-| Organización | Git, ramas, pull requests, historias de usuario y tableros Kanban |
-| Automatización | GitHub Actions para ejecutar las pruebas |
+| Desarrollo | Python, JavaScript, TypeScript, Java y PHP |
+| Web | Node.js/npm, React, Next.js, Vue, Vite y WordPress |
+| API y datos | FastAPI, Pydantic, Swagger, PostgreSQL, SQLAlchemy y Redis |
+| Sistemas y soporte | Windows, Linux/Unix, Bash, PowerShell, Active Directory, GPO y Microsoft 365 |
+| Redes | Fundamentos Cisco, LAN/WiFi, switching, routing y diagnóstico de conectividad |
+| Ciberseguridad | Formación y prácticas con Splunk, Wireshark, Nmap, Burp Suite y OWASP ZAP |
+| Seguridad de aplicaciones | JWT, Argon2, permisos por rol y protección de datos |
+| Entornos y calidad | Docker, Git/GitHub, GitHub Actions y pytest |
+| Organización y docencia | Jira, Agile/Kanban, documentación técnica y materiales educativos |
+
+<details>
+<summary><strong>Formación complementaria</strong></summary>
+
+- Redes y sistemas: formación Cisco CCNA, CyberOps, DevNet y Linux Essentials; habilitación como instructor de Cisco Networking Academy.
+- Seguridad: Seguridad Informática, hacking ético, seguridad OT y formación de Blue Team con Splunk.
+- Cloud e IA: formación en AWS Cloud y Big Data; ampliación actual en Inteligencia Artificial.
+
+</details>
 
 ## 🚀 Proyectos destacados
 
