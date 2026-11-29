@@ -6,19 +6,7 @@
 
 Aprendo construyendo proyectos, entendiendo cada decisión y mejorando paso a paso.
 
-[![Python](https://img.shields.io/badge/Python-3.12-111827?style=for-the-badge&logo=python&logoColor=4ade80)](https://www.python.org/)
-[![FastAPI](https://img.shields.io/badge/FastAPI-API-111827?style=for-the-badge&logo=fastapi&logoColor=4ade80)](https://fastapi.tiangolo.com/)
-[![PostgreSQL](https://img.shields.io/badge/PostgreSQL-Datos-111827?style=for-the-badge&logo=postgresql&logoColor=4ade80)](https://www.postgresql.org/)
-[![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-Pruebas-111827?style=for-the-badge&logo=githubactions&logoColor=4ade80)](https://github.com/ivanmartinezsanchez/Zapateria_Phrenetic/actions)
-
-<br>
-
-[![Node.js](https://img.shields.io/badge/Node.js-npm-111827?style=for-the-badge&logo=nodedotjs&logoColor=4ade80)](https://nodejs.org/)
-[![React](https://img.shields.io/badge/React-Web-111827?style=for-the-badge&logo=react&logoColor=4ade80)](https://react.dev/)
-[![Linux y Bash](https://img.shields.io/badge/Linux-Bash-111827?style=for-the-badge&logo=gnubash&logoColor=4ade80)](https://github.com/ivanmartinezsanchez/unix-mision)
-[![Docker](https://img.shields.io/badge/Docker-Contenedores-111827?style=for-the-badge&logo=docker&logoColor=4ade80)](https://www.docker.com/)
-[![Seguridad](https://img.shields.io/badge/Seguridad-JWT_y_permisos-111827?style=for-the-badge&logo=owasp&logoColor=4ade80)](https://github.com/ivanmartinezsanchez/Zapateria_Phrenetic)
-
+![Python, FastAPI, PostgreSQL, Node.js, React, Linux/Bash, Docker, GitHub Actions, Seguridad y Despliegue](assets/technologies.svg)
 
 </div>
 
